@@ -1,0 +1,11 @@
+# CAIN-42 Prioritized RSI Research Backlog (Post HIERCOMP-1)
+
+**Mandatory Scientific Status:**  
+`AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external replications: 0`
+
+| Priority | Experiment ID | Targeted Bottleneck | Falsifiable Mechanism | Expected Compute Cost | Risk |
+|---|---|---|---|---|---|
+| **P0 (Next)** | `HIERCOMP-2` | `REG8` / `SEQ1D` depth-4 discovery wall + Round-2/3 compounding plateau (`H2`/`H3`/`H8`/`H9`) | **Autonomous Inverse-Guided Meet-in-the-Middle + Hierarchical Round-2/3 Compounding**: feed G1's autonomously discovered exact unary inverses (`u(u_inv(x)) == x`, e.g., `NOT`, `BNOT`, `NEG`, `REV`, `ROTL<->ROTR`) directly into O(1) multi-target backward checking (zero branching-factor increase!) + multi-tier Round-2/3 abstraction compounding. Compare strictly against `HIERCOMP-1` frozen baseline AND `OE_EQ_LEDGER` at `<= 1.00x` full-ledger ops and `<= 1.05x` CPU. | ~3–6 min wall, <16 MB RAM | Low-Med (falsifiable; may still plateau on R3 or partial-supervision `REG8` overfits) |
+| **P1** | `HIERCOMP-3` | Partial-supervision overfitting under 2–3 I/O examples (`H4`, `H10`) | **Cross-Domain Structural + Semantic Consistency Meta-Evaluator**: augment structural features with domain-agnostic *perturbation stability* / *input-sensitivity invariance* features evaluated on self-generated holdout pools, tested zero-shot on `REG8` (3 vis / 13 hid) and `SEQ1D` (2 vis / 10 hid) against `HAND_MDL` and `SHUFFLED_META_CTRL`. | ~4 min wall, <16 MB RAM | Med (extra evaluation ops must repay full-ledger cost) |
+| **P2** | `OUTSIDER-BENCH-1` | Internal benchmark limitation (all HIERCOMP-1 tasks are self-authored) | Test frozen `HIERCOMP-2` discovery engine on an **outsider-authored** benchmark corpus (e.g., SyGuS bitvector / Boolean synthesis tracks or MIT-licensed DreamCoder list/string benchmarks) under strict full-ledger equal-CPU/equal-ops accounting. | ~10 min wall | Med-High (outsider tasks expose distribution-shift failure modes honestly) |
+| **P3** | `EXT-REPL-1` | `Independent external replications: 0` | Maintain zero-dependency C99 + pure-Python clean-room replication kits (`rerun.sh` + `verify_*_offline.py`) ready for unaffiliated third-party hardware verification (no external outreach without explicit user authorization). | N/A | Requires external party |
