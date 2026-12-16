@@ -1,7 +1,7 @@
 # CAIN-42 HIERCOMP-1: Unconfounded Equal-Ledger Hierarchical Compositional RSI & Cross-Domain Failure Audit
 
 **Mandatory Scientific Status:**  
-`AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external replications: 0`
+`AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External verification of this repository: open`
 
 ## Headline Result (20 Fresh Confirmatory Seeds `101..120`, `61,440` Held-Out Evaluations)
 - **Preregistered Primary Hypotheses:** **`2/10` SUPPORTED (`H5`, `H6`); `8/10` NOT SUPPORTED (`H1`–`H4`, `H7`–`H10`)** under strict fail-closed Holm-Bonferroni (`p < 0.05`), family-clustered bootstrap 95% CI `> 0`, SESOI, and full-ledger compute caps.
@@ -29,3 +29,6 @@ Full clean-room C99 compilation & bit-exact 20-seed reproduction:
 - [verifier/clean_rescore.py](verifier/clean_rescore.py) — Independent Python S-expression re-executor (`36,175/36,175` programs, `0` mismatches)
 - [verifier/verify_hiercomp_offline.py](verifier/verify_hiercomp_offline.py) — 8-check offline verifier + 8-vector tamper suite
 - [FROZEN.sha256](FROZEN.sha256) & [MANIFEST.sha256](MANIFEST.sha256) — Cryptographic integrity manifests
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
